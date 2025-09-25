@@ -53,7 +53,7 @@ A powerful, free, and open-source OSINT (Open Source Intelligence) toolkit desig
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/Cyb3rEDT-T001s/CyberEDT-OSINT-Toolkit.git
+   git clone https://github.com/Cyb3rEDT-T001s/Cyb3rEDT_OSINT.git
    cd CyberEDT-OSINT-Toolkit
    ```
 
